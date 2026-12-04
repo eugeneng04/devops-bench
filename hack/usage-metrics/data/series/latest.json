@@ -2,11 +2,11 @@
   "apiVersion": "usage-metrics/v1",
   "kind": "UsageSeries",
   "formatVersion": 1,
-  "generatedAt": "2026-11-30T17:23:02Z",
+  "generatedAt": "2026-12-04T06:18:08Z",
   "provenance": {
-    "collectorSha": "9cb236a3c14ce8e647944daf570ab7a7c1bce056",
-    "workflowRunUrl": "https://github.com/eugeneng04/devops-bench/actions/runs/46472637864",
-    "writtenAt": "2026-11-30T17:23:02Z"
+    "collectorSha": "4f95d28c7c1ebd2a9c3b69eaba4e809458803925",
+    "workflowRunUrl": "https://github.com/eugeneng04/devops-bench/actions/runs/47280233998",
+    "writtenAt": "2026-12-04T06:18:08Z"
   },
   "unreadable": [
     {
@@ -99,6 +99,10 @@
     },
     {
       "date": "2026-11-30",
+      "reason": "classification failed: TypeError(\"unsupported operand type(s) for -: 'NoneType' and 'int'\")"
+    },
+    {
+      "date": "2026-12-04",
       "reason": "classification failed: TypeError(\"unsupported operand type(s) for -: 'NoneType' and 'int'\")"
     }
   ],
